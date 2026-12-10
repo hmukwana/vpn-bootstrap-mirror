@@ -1,27 +1,57 @@
 {
-  "updated_at": 1796605544689,
-  "updated_iso": "2026-12-07T04:05:44.689457",
-  "count": 43,
+  "updated_at": 1796864724720,
+  "updated_iso": "2026-12-10T04:05:24.720035",
+  "count": 31,
   "servers": [
     {
-      "id": "6ee219b4-34f1-42b9-bcae-d35cfd81a74f",
-      "name": "Netherlands 6",
-      "flag": "NL",
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.194:8080#%F0%9F%87%B3%F0%9F%87%B1%5Bwww.v2nodes.com%5D%20ss-NL-6585...",
-      "protocol": "SS",
+      "id": "14b830da-efc1-4ad3-8f7a-b2870b27d1eb",
+      "name": "United States 12",
+      "flag": "US",
+      "uri": "vless://13a35482-25e7-4939-831f-4fb3b70c493a@172.67.76.35:443?sni=jghj-4yv.pages.dev&type=ws&host=jghj-4yv.pages.dev&path=/redirect.html/proxyip=ProxyIP.US.CMLiussss.netfp=chrome&security=tls#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD%20%7C%20DEU%20%234",
+      "protocol": "VLESS",
       "premium": false,
-      "speed": 8.89,
-      "ping": 348.57
+      "speed": 51.54,
+      "ping": 82.63
     },
     {
-      "id": "c4d566de-d351-4796-836c-bfb5725ff370",
-      "name": "France Lite",
-      "flag": "FR",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.189.142:19999#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%236",
+      "id": "1c0d6173-ea41-41e2-8bd7-08161a090f39",
+      "name": "United States 2",
+      "flag": "US",
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.134:19999#%F0%9F%87%BA%F0%9F%87%B8%5Bwww.v2nodes.com%5D%20ss-US-1616...",
       "protocol": "SS",
       "premium": false,
-      "speed": 8.65,
-      "ping": 318.55
+      "speed": 38.09,
+      "ping": 72.32
+    },
+    {
+      "id": "4521b9f9-2082-46eb-a8dd-58428e620123",
+      "name": "United States 13",
+      "flag": "US",
+      "uri": "vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@104.16.66.53:443?sni=senflarelink-node-x0ud9q.pages.dev&type=ws&host=senflarelink-node-x0ud9q.pages.dev&path=/fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%20%2320",
+      "protocol": "VLESS",
+      "premium": false,
+      "speed": 27.47,
+      "ping": 197.24
+    },
+    {
+      "id": "f8bec619-8d46-481e-acb8-96f4586a6713",
+      "name": "United States 19",
+      "flag": "US",
+      "uri": "vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@104.17.115.244:443?sni=senflarelink-node-l6kpt0.pages.dev&type=ws&host=senflarelink-node-l6kpt0.pages.dev&path=/fp=chrome&security=tls#%F0%9F%87%B8%F0%9F%87%AC%5Bwww.v2nodes.com%5D%20vless-SG%20%232",
+      "protocol": "VLESS",
+      "premium": false,
+      "speed": 24.72,
+      "ping": 213.03
+    },
+    {
+      "id": "60093395-0d94-447f-936b-be341ba0736a",
+      "name": "United States 11",
+      "flag": "US",
+      "uri": "vless://87f11bac-7d5a-408b-877b-5436bf9a1485@104.26.14.111:2096?sni=sayna-marazazian-try3324xyzcvbsfdg.pages.dev&type=ws&host=sayna-marazazian-try3324xyzcvbsfdg.pages.dev&path=/novels/torrent/teacher/pasargadcofp=firefox&security=tls#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%20%238",
+      "protocol": "VLESS",
+      "premium": false,
+      "speed": 8.56,
+      "ping": 89.29
     },
     {
       "id": "052751f4-a97e-420a-8818-85aff4ca9f2b",
@@ -30,138 +60,38 @@
       "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.61:8080#%F0%9F%87%B3%F0%9F%87%B1NL_7%7C3.7MB/s",
       "protocol": "SS",
       "premium": false,
-      "speed": 8.37,
-      "ping": 412.22
-    },
-    {
-      "id": "1afa0d32-bb70-448b-a13a-8d3109d59af1",
-      "name": "Netherlands 5",
-      "flag": "NL",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.19.29:19999#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%239",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 8.36,
-      "ping": 368.71
-    },
-    {
-      "id": "c4a4a2a3-7dec-4b74-a983-84ff315acf5a",
-      "name": "Netherlands 4",
-      "flag": "NL",
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.203:8080#%F0%9F%87%B3%F0%9F%87%B1%5Bwww.v2nodes.com%5D%20ss-NL-1452...%20%232",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 8.33,
-      "ping": 354.37
-    },
-    {
-      "id": "f80bd618-e802-4506-af26-ccfdf879aa9e",
-      "name": "Germany 7",
-      "flag": "DE",
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.149.88:443#%F0%9F%87%A9%F0%9F%87%AA_DE_%E5%BE%B7%E5%9B%BD_IPV4",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 8.31,
-      "ping": 359.8
-    },
-    {
-      "id": "9646bc51-1ba7-4bee-9b65-9078bcc0ef19",
-      "name": "Netherlands 7",
-      "flag": "NL",
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.216:8080#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%2311",
-      "protocol": "SS",
-      "premium": false,
       "speed": 8.27,
-      "ping": 335.12
+      "ping": 328.26
     },
     {
-      "id": "fc52e4f8-8f1f-425c-833d-8e02bdc68c5c",
-      "name": "Germany 8",
-      "flag": "DE",
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.128.109:443#%F0%9F%87%A9%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20ss-DE-1624...%20%231",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 8.2,
-      "ping": 365.92
-    },
-    {
-      "id": "2d8f674a-b5dc-4113-8037-23a0401e046d",
-      "name": "Netherlands 2",
-      "flag": "NL",
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.198:8080#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%2312",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 8.09,
-      "ping": 184.51
-    },
-    {
-      "id": "ea398564-383d-4bcf-90c3-22053388c667",
+      "id": "d8701ada-25ee-48c1-9103-5bcf15af283a",
       "name": "Germany 4",
       "flag": "DE",
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.149.88:443#%E5%BE%B7%E5%9B%BD+%E9%98%BF%E9%87%8C%E4%BA%91",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.143.169:443#%F0%9F%87%A9%F0%9F%87%AA_DE_%E5%BE%B7%E5%9B%BD_IPV4",
       "protocol": "SS",
       "premium": false,
-      "speed": 7.85,
-      "ping": 356.35
+      "speed": 8.11,
+      "ping": 361.15
     },
     {
-      "id": "98d1373d-a27c-4986-bb89-3358978155cf",
-      "name": "Germany 5",
+      "id": "6ba473d7-1538-4400-bcf1-672d5041a4ed",
+      "name": "Germany 1",
       "flag": "DE",
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG9QOGZ0elB0VGRteGpIc01ybFVVZnR0TmtpMTRCeS80SWpPQmw4bUYwbz0@89.127.3.124:443#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD%20%7C%20DEU",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.149.88:443#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD%20%7C%20DEU",
       "protocol": "SS",
       "premium": false,
-      "speed": 7.82,
-      "ping": 373.19
+      "speed": 8.02,
+      "ping": 389.52
     },
     {
-      "id": "9ba7aea7-082c-4835-a0ea-1c5e435b26a0",
-      "name": "Canada Lite",
-      "flag": "CA",
-      "uri": "ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%231",
+      "id": "5729f48e-e12b-44bc-b217-79dc50a03c4a",
+      "name": "Germany 2",
+      "flag": "DE",
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOY0FYYzBVWkk2eVFKRTFwOFFtT3Y4@57.129.113.16:8388#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%232",
       "protocol": "SS",
       "premium": false,
-      "speed": 7.81,
-      "ping": 378.27
-    },
-    {
-      "id": "62096194-b654-4b24-b463-0ebf8880f6a0",
-      "name": "Netherlands 9",
-      "flag": "NL",
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%2310",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 7.78,
-      "ping": 353.45
-    },
-    {
-      "id": "05d3c315-6e43-4ab9-9260-2667f0746289",
-      "name": "Switzerland 3",
-      "flag": "CH",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#%F0%9F%87%A8%F0%9F%87%AD%5Bwww.v2nodes.com%5D%20ss-CH-1615...%20%231",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 7.77,
-      "ping": 449.63
-    },
-    {
-      "id": "acb8cd92-1090-44f4-8fbc-66c2a3137472",
-      "name": "Italy 3",
-      "flag": "IT",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#%F0%9F%87%AE%F0%9F%87%B9IT_4%7C2.1MB/s",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 7.75,
-      "ping": 396.57
-    },
-    {
-      "id": "b447d2ff-a402-47ea-908b-a3bafa56c4c6",
-      "name": "Italy 6",
-      "flag": "IT",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#%F0%9F%87%AE%F0%9F%87%B9%5Bwww.v2nodes.com%5D%20ss-IT-1619...%20%236",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 7.68,
-      "ping": 392.32
+      "speed": 7.95,
+      "ping": 391.25
     },
     {
       "id": "025d3b3d-1ae6-4a19-98c0-26f00b0818a9",
@@ -170,18 +100,8 @@
       "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#%F0%9F%87%AE%F0%9F%87%B9IT_4%7C2.8MB/s",
       "protocol": "SS",
       "premium": false,
-      "speed": 7.67,
-      "ping": 454.53
-    },
-    {
-      "id": "af30d836-cc14-4d0a-90ec-6bbf45e08f50",
-      "name": "Netherlands 3",
-      "flag": "NL",
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.213:8080#%F0%9F%87%B3%F0%9F%87%B1%5Bwww.v2nodes.com%5D%20ss-NL-1452...%20%233",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 7.65,
-      "ping": 384.99
+      "speed": 7.86,
+      "ping": 386.15
     },
     {
       "id": "0516c579-501b-448a-a62a-247e332434a2",
@@ -190,138 +110,128 @@
       "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9%20%7C%20ITA%20%234",
       "protocol": "SS",
       "premium": false,
-      "speed": 7.58,
-      "ping": 450.71
+      "speed": 7.81,
+      "ping": 390.96
     },
     {
-      "id": "f0b39ccb-e181-4252-b662-a5f6e2eea3c2",
-      "name": "Germany 3",
+      "id": "4f48076f-5922-4971-83aa-af73b94c381f",
+      "name": "Canada 3",
+      "flag": "CA",
+      "uri": "trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?security=tls&sni=jiangjc.pages.dev&type=ws&path=/&Host=jiangjc.pages.dev#%F0%9F%8F%81RELAY-172.64.146.66-0518",
+      "protocol": "TROJAN",
+      "premium": false,
+      "speed": 7.65,
+      "ping": 123.64
+    },
+    {
+      "id": "31bad834-f37e-461f-ae71-90064914316f",
+      "name": "Germany 5",
       "flag": "DE",
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.170.95:443#%F0%9F%87%A9%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20ss-DE-1624...%20%232",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.148.169:443#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD%20%7C%20DEU",
       "protocol": "SS",
       "premium": false,
-      "speed": 7.45,
-      "ping": 357.28
+      "speed": 7.6,
+      "ping": 382.01
     },
     {
-      "id": "c116718e-b569-4c41-aa36-2d56f95c227c",
-      "name": "Switzerland Pro",
-      "flag": "CH",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@186.190.215.251:19999#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%233",
+      "id": "81c21a0a-d2dd-4cc5-bb97-2954550cfb48",
+      "name": "Germany 6",
+      "flag": "DE",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.183.65:443#%E5%BE%B7%E5%9B%BD+%E9%98%BF%E9%87%8C%E4%BA%91",
       "protocol": "SS",
       "premium": false,
-      "speed": 7.37,
-      "ping": 408.62
+      "speed": 7.58,
+      "ping": 353.48
     },
     {
-      "id": "de358c0a-fa05-4b29-bd6a-7a65c844daea",
-      "name": "Italy 9",
-      "flag": "IT",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 7.37,
-      "ping": 392.93
-    },
-    {
-      "id": "8297d9ce-fdd3-4f25-8df5-e6cf2be1a43c",
+      "id": "b988ba0c-6feb-498a-a7c7-68dedbc27476",
       "name": "Italy 2",
       "flag": "IT",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9%20%7C%20ITA%20%233",
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#%F0%9F%87%AE%F0%9F%87%B9%5Bwww.v2nodes.com%5D%20ss-IT-1619...%20%233",
       "protocol": "SS",
       "premium": false,
-      "speed": 7.36,
-      "ping": 411.02
+      "speed": 7.56,
+      "ping": 391.12
     },
     {
-      "id": "9b16ae4d-e0b5-4dde-b0db-8e3c127e74b1",
-      "name": "Italy 7",
+      "id": "bdd42e4e-c472-475f-882b-b25c39ef3a01",
+      "name": "Italy 3",
       "flag": "IT",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9%20%7C%20ITA%20%231",
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA",
       "protocol": "SS",
       "premium": false,
-      "speed": 7.34,
-      "ping": 392.14
+      "speed": 7.54,
+      "ping": 386.71
     },
     {
-      "id": "f93d9834-ced1-4a5c-8f0b-7908106b2fc3",
+      "id": "5cd29bb8-a499-492a-8c88-73f34caa74cf",
       "name": "Italy 5",
       "flag": "IT",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#%F0%9F%87%AE%F0%9F%87%B9IT_5%7C2.5MB/s",
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA",
       "protocol": "SS",
       "premium": false,
-      "speed": 7.3,
-      "ping": 392.02
+      "speed": 7.5,
+      "ping": 388.42
     },
     {
-      "id": "0dbed165-51c7-495a-8692-fc6277ef6efa",
+      "id": "63cabfb3-36a6-4c40-906e-298f6e31c33c",
+      "name": "Germany 7",
+      "flag": "DE",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.149.216:443#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%231",
+      "protocol": "SS",
+      "premium": false,
+      "speed": 7.41,
+      "ping": 753.12
+    },
+    {
+      "id": "05d3c315-6e43-4ab9-9260-2667f0746289",
+      "name": "Switzerland 3",
+      "flag": "CH",
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#%F0%9F%87%A8%F0%9F%87%AD%5Bwww.v2nodes.com%5D%20ss-CH-1615...%20%231",
+      "protocol": "SS",
+      "premium": false,
+      "speed": 7.39,
+      "ping": 410.27
+    },
+    {
+      "id": "faf5282a-237a-45d0-b247-4d1f71707080",
+      "name": "Italy 7",
+      "flag": "IT",
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA",
+      "protocol": "SS",
+      "premium": false,
+      "speed": 7.19,
+      "ping": 390.23
+    },
+    {
+      "id": "72633636-fa38-46e9-9962-769b4a2595f8",
+      "name": "Italy 6",
+      "flag": "IT",
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#%F0%9F%87%AE%F0%9F%87%B9%5Bwww.v2nodes.com%5D%20ss-IT-1619...%20%237",
+      "protocol": "SS",
+      "premium": false,
+      "speed": 7.09,
+      "ping": 390.58
+    },
+    {
+      "id": "3b9610d0-800a-4507-b723-cae6cf64f60a",
       "name": "Italy 1",
       "flag": "IT",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#%F0%9F%87%AE%F0%9F%87%B9IT_2%7C3.0MB/s",
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#%F0%9F%87%AE%F0%9F%87%B9IT_1%7C1.5MB/s",
       "protocol": "SS",
       "premium": false,
-      "speed": 7.22,
-      "ping": 410.18
+      "speed": 7.04,
+      "ping": 400.25
     },
     {
-      "id": "bd2c0c9a-eabb-4f43-b8c2-99dc4e61c495",
-      "name": "Italy 8",
-      "flag": "IT",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%237",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 7.17,
-      "ping": 392.2
-    },
-    {
-      "id": "145b8635-db85-4095-ba99-8d567a4706d3",
-      "name": "Nigeria 1",
-      "flag": "NG",
-      "uri": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.149.13:25661?&security=reality&flow=xtls-rprx-vision&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&sid=515609a16c7e755d&fp=firefox&sni=drive-spain.peregrine-sub.net&type=tcp&headerType=none&host=drive-spain.peregrine-sub.net&path=%2F#%F0%9F%87%B1%F0%9F%87%BE%20LY_46",
-      "protocol": "VLESS",
-      "premium": false,
-      "speed": 6.67,
-      "ping": 434.93
-    },
-    {
-      "id": "66597025-ca19-4953-a108-4af297d328c7",
+      "id": "1a303b38-8dad-463e-93e5-677c87e5b4a1",
       "name": "Italy 4",
       "flag": "IT",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#%F0%9F%87%AE%F0%9F%87%B9IT_3%7C2.5MB/s",
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#%F0%9F%87%AE%F0%9F%87%B9%5Bwww.v2nodes.com%5D%20ss-IT-1619...%20%238",
       "protocol": "SS",
       "premium": false,
-      "speed": 6.63,
-      "ping": 393.09
-    },
-    {
-      "id": "cf5606f7-fb59-4201-a4d6-4057b588f372",
-      "name": "Finland Lite",
-      "flag": "FI",
-      "uri": "ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%234",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 5.93,
-      "ping": 414.0
-    },
-    {
-      "id": "25d65caf-05bc-48ca-9f75-9b6be17224fd",
-      "name": "Germany 1",
-      "flag": "DE",
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.171.1:443#%F0%9F%87%A9%F0%9F%87%AA_DE_%E5%BE%B7%E5%9B%BD_IPV4%20(2)",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 5.46,
-      "ping": 380.89
-    },
-    {
-      "id": "2a882ec6-5b9c-45a4-96ce-c76c1792e187",
-      "name": "Germany 9",
-      "flag": "DE",
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.143.169:443#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD%20%7C%20DEU",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 5.44,
-      "ping": 366.02
+      "speed": 7.01,
+      "ping": 389.29
     },
     {
       "id": "02a493c6-ca3b-4b68-80ca-ad2c011a5e90",
@@ -330,58 +240,8 @@
       "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.175:19999#%F0%9F%87%AB%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20ss-FR-1615...%20%231",
       "protocol": "SS",
       "premium": false,
-      "speed": 5.41,
-      "ping": 371.11
-    },
-    {
-      "id": "b8da77c7-a811-4217-9b7b-f9612ff019ae",
-      "name": "Germany 6",
-      "flag": "DE",
-      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.149.88:443#%F0%9F%87%A9%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20ss-DE-1622...",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 3.78,
-      "ping": 764.9
-    },
-    {
-      "id": "00aef0e8-8fd0-4bb3-b7a1-2252a14a28bf",
-      "name": "Germany 6",
-      "flag": "DE",
-      "uri": "ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@213.202.208.199:7001#%F0%9F%87%A9%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20ss-DE-1247...",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 3.38,
-      "ping": 974.52
-    },
-    {
-      "id": "06a5bcdf-a183-408f-8f97-e224e45d0010",
-      "name": "Canada 1",
-      "flag": "CA",
-      "uri": "ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.79.49.116:8882#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%233",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 1.63,
-      "ping": 1262.2
-    },
-    {
-      "id": "8197d347-9957-4ed3-a943-b51e9d28c889",
-      "name": "South Africa Pro",
-      "flag": "ZA",
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%2314",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 1.33,
-      "ping": 875.67
-    },
-    {
-      "id": "a4c5d2e7-49cc-49f4-8145-938ba9b6ec18",
-      "name": "Singapore Fast",
-      "flag": "SG",
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%2313",
-      "protocol": "SS",
-      "premium": false,
-      "speed": 1.2,
-      "ping": 954.31
+      "speed": 6.4,
+      "ping": 1379.11
     },
     {
       "id": "04db2e55-58cd-4dee-be11-99e88861110b",
@@ -390,18 +250,48 @@
       "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.149.216:443#%F0%9F%87%A9%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20ss-DE-1624...",
       "protocol": "SS",
       "premium": false,
-      "speed": 0.98,
-      "ping": 500.18
+      "speed": 5.84,
+      "ping": 2535.05
     },
     {
-      "id": "f15c435c-13d9-47ed-bdb7-5c637962905c",
-      "name": "France 1",
-      "flag": "FR",
-      "uri": "vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.242.3.9:443?encryption=none&fp=chrome&headerType=none&pbk=9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w&security=reality&sid=81aa48dc17a132ee&sni=c12d96t.es7.h1clayd.click&type=tcp#%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM",
+      "id": "c3432d71-8fc6-4be0-996d-8297064086d3",
+      "name": "Canada 4",
+      "flag": "CA",
+      "uri": "vless://b2f2f9f2-1864-48ea-839b-22815faff1f1@188.114.97.6:443?sni=stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev&alpn=http/1.1&type=ws&host=stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev&path=/9BozNyvQ8VdRvsYX?ed=2560fp=unsafe&security=tls#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%20%237",
       "protocol": "VLESS",
       "premium": false,
-      "speed": 0.39,
-      "ping": 3409.02
+      "speed": 5.78,
+      "ping": 235.16
+    },
+    {
+      "id": "23aaafde-cd0e-47bc-9272-f7f9e9a92fdf",
+      "name": "Canada Standard",
+      "flag": "CA",
+      "uri": "ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-",
+      "protocol": "SS",
+      "premium": false,
+      "speed": 4.47,
+      "ping": 692.12
+    },
+    {
+      "id": "6b8b0343-4b0d-47bf-9c36-ca6bf1146d1e",
+      "name": "Germany 3",
+      "flag": "DE",
+      "uri": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@47.254.128.109:443#%F0%9F%87%A9%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20ss-DE-4959...",
+      "protocol": "SS",
+      "premium": false,
+      "speed": 3.22,
+      "ping": 783.84
+    },
+    {
+      "id": "00aef0e8-8fd0-4bb3-b7a1-2252a14a28bf",
+      "name": "Germany 6",
+      "flag": "DE",
+      "uri": "ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@213.202.208.199:7001#%F0%9F%87%A9%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20ss-DE-1247...",
+      "protocol": "SS",
+      "premium": false,
+      "speed": 0.37,
+      "ping": 5846.07
     },
     {
       "id": "040e9201-9bc2-4242-8fbb-31413c8d0120",
@@ -410,8 +300,8 @@
       "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.150.152.38:19999#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%2312",
       "protocol": "SS",
       "premium": true,
-      "speed": 12.86,
-      "ping": 285.29
+      "speed": 12.1,
+      "ping": 222.51
     },
     {
       "id": "060c9c45-545c-4feb-868b-923cd4441d0d",
@@ -420,18 +310,8 @@
       "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.54:19999#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9%20%7C%20ITA",
       "protocol": "SS",
       "premium": true,
-      "speed": 7.69,
-      "ping": 444.04
-    },
-    {
-      "id": "29e56a11-625f-4d60-ace1-2a5419e634be",
-      "name": "Canada 4",
-      "flag": "CA",
-      "uri": "vless://f2a73750-3087-48ff-a763-1348c15dce68@162.159.152.4:443?allowInsecure=0&sni=rAyAn-007.mAxImA.DpDnS.OrG&type=ws&host=rAyAn-007.mAxImA.DpDnS.OrG&path=/fp=chrome&security=tls#%F0%9F%87%B8%F0%9F%87%AC%5Bwww.v2nodes.com%5D%20vless-SG-7...",
-      "protocol": "VLESS",
-      "premium": true,
       "speed": 7.28,
-      "ping": 250.04
+      "ping": 390.42
     }
   ]
 }
