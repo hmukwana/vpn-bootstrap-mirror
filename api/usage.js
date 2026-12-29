@@ -5,49 +5,16 @@ const DOCS_URL = `https://firestore.googleapis.com/v1/projects/${FIRESTORE_PROJE
 const GLOBAL_URL = `${DOCS_URL}/usage_stats/global?key=${FIRESTORE_API_KEY}`;
 const INSTALL_ID = /^[A-Za-z0-9_-]{8,64}$/;
 
-function parseFirestoreGlobal(doc) {
+async function readFirestoreGlobal() {
+  const response = await fetch(GLOBAL_URL, { cache: 'no-store' });
+  if (!response.ok) throw new Error(`firestore global ${response.status}`);
+  const doc = await response.json();
   const fields = doc.fields || {};
   return {
     total_bytes: Number(fields.total_bytes?.integerValue || 0),
     users: Number(fields.users?.integerValue || 0),
     updated_at: Number(fields.updated_at?.integerValue || 0),
   };
-}
-
-async function readFirestoreAggregate() {
-  let total = 0;
-  let users = 0;
-  let updated = 0;
-  let token = null;
-  for (let page = 0; page < 100; page++) {
-    const url =
-      `${DOCS_URL}/usage?key=${FIRESTORE_API_KEY}&pageSize=300` +
-      (token ? `&pageToken=${encodeURIComponent(token)}` : '');
-    const response = await fetch(url, { cache: 'no-store' });
-    if (!response.ok) throw new Error(`firestore list ${response.status}`);
-    const data = await response.json();
-    for (const doc of data.documents || []) {
-      const fields = doc.fields || {};
-      const bytes = Number(fields.total_bytes?.integerValue || 0);
-      const when = Number(fields.updated_at?.integerValue || 0);
-      if (Number.isFinite(bytes) && bytes >= 0) total += bytes;
-      if (Number.isFinite(when) && when > updated) updated = when;
-      users += 1;
-    }
-    token = data.nextPageToken;
-    if (!token) break;
-  }
-  return { total_bytes: total, users, updated_at: updated };
-}
-
-async function readFirestoreGlobal() {
-  try {
-    const aggregate = await readFirestoreAggregate();
-    if (aggregate.users > 0) return aggregate;
-  } catch (_) {}
-  const response = await fetch(GLOBAL_URL, { cache: 'no-store' });
-  if (!response.ok) throw new Error(`firestore global ${response.status}`);
-  return parseFirestoreGlobal(await response.json());
 }
 
 async function writeFirestoreUsage(installId, totalBytes) {
@@ -95,6 +62,7 @@ async function proxyVps(method, url, body) {
     method,
     headers: { 'Content-Type': 'application/json' },
     cache: 'no-store',
+    signal: AbortSignal.timeout ? AbortSignal.timeout(2500) : undefined,
   };
   if (method === 'POST') init.body = body;
   const upstream = await fetch(url, init);
@@ -156,20 +124,22 @@ module.exports = async (req, res) => {
       parsed.total_bytes >= 0 &&
       parsed.total_bytes <= 1e15;
 
-    const [upstream, firestore] = await Promise.all([
-      proxyVps('POST', `${TARGET}/sync`, body).catch(() => null),
-      writeFirestoreUsage(
-        parsed?.install_id,
-        parsed?.total_bytes,
-      ).catch(() => null),
-    ]);
+    try {
+      const upstream = await proxyVps('POST', `${TARGET}/sync`, body);
+      if (upstream.ok) {
+        res.status(upstream.status);
+        res.setHeader('Content-Type', upstream.contentType);
+        res.send(upstream.text);
+        return;
+      }
+    } catch (_) {}
 
-    if (upstream && upstream.ok) {
-      res.status(upstream.status);
-      res.setHeader('Content-Type', upstream.contentType);
-      res.send(upstream.text);
-      return;
-    }
+    const firestore = validPayload
+      ? await writeFirestoreUsage(
+          parsed.install_id,
+          parsed.total_bytes,
+        ).catch(() => null)
+      : null;
 
     if (validPayload && firestore && firestore.ok) {
       let global = { total_bytes: 0, users: 0, updated_at: 0 };
@@ -178,19 +148,13 @@ module.exports = async (req, res) => {
       } catch (_) {}
       res.status(200).json({
         your_total_bytes: parsed.total_bytes,
-        total_bytes: global.total_bytes,
-        users: global.users,
+        total_bytes: Math.max(global.total_bytes, parsed.total_bytes),
+        users: Math.max(global.users, 1),
         updated_at: Math.max(global.updated_at, Date.now()),
       });
       return;
     }
 
-    if (upstream) {
-      res.status(upstream.status);
-      res.setHeader('Content-Type', upstream.contentType);
-      res.send(upstream.text);
-      return;
-    }
     res.status(502).json({ error: 'mirror_unreachable' });
     return;
   }
