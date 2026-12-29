@@ -17,5 +17,15 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/usage/sync",
+      "destination": "/api/usage?action=sync"
+    },
+    {
+      "source": "/usage",
+      "destination": "/api/usage?action=global"
+    }
   ]
 }
